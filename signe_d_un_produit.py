@@ -4,8 +4,6 @@ if n < 0 and n1 < 0:
     print("Produit positif")
 elif (n < 0 and n1 > 0 )or (n > 0 and n1 < 0):
     print("Produit négatif")
-elif n < 0 and n1 < 0 :
-    print("Produit positif")
 else:
     print("null")
      

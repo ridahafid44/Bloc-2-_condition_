@@ -6,7 +6,7 @@ if prix <= 0 or heure < 0 :
 else:
     if heure >= 24:
         print("erreur")
-    elif heure >= 20 or heure <= 6:
+    elif heure >= 20 or heure < 6:
         print("le prix est : ", prix1 , "dh")
     else:
         print("le prix est : ", prix , "dh")
